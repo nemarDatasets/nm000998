@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Haoyi Zheng": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28528001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34133/cbsystems.0205",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000998",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000998",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Additional Data for Safety Decision-Making for Autonomous Vehicles Integrating Passenger Physiological States by fNIRS.zip",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "53.89 MB (31 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset supporting research on safety decision-making for autonomous vehicles that integrates passenger physiological states. The recordings accompany a study approved by the Institutional Review Board of Tsinghua University. The data were originally deposited on figshare and redistributed under a CC-BY-4.0 license.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "autonomous vehicles"
+    },
+    {
+      "term": "passenger physiological states"
+    },
+    {
+      "term": "safety decision-making"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "8b1a6420d04222260573d812f9bb7dd96233ee33290caf3a7c4126cf5e2f62a9"
+}
