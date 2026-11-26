@@ -1,0 +1,11 @@
+{
+  "TaskName": "cutin",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 244.6,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "OctaMon"
+}

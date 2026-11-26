@@ -1,0 +1,24 @@
+{
+  "Name": "Additional Data for Safety Decision-Making for Autonomous Vehicles Integrating Passenger Physiological States by fNIRS.zip",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Haoyi Zheng"
+  ],
+  "EthicsApprovals": [
+    "This study complied with the Declaration of Helsinki and later amendments of it. The content and procedures of this study were approved by the Institutional Review Board of Tsinghua University. (europepmc:PMC12069881 (doi:10.34133/cbsystems.0205))"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/Additional_Data_for_Safety_Decision-Making_for_Autonomous_Vehicles_Integrating_Passenger_Physiological_States_by_fNIRS_zip/28528001/2",
+    "https://doi.org/10.34133/cbsystems.0205"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/Additional_Data_for_Safety_Decision-Making_for_Autonomous_Vehicles_Integrating_Passenger_Physiological_States_by_fNIRS_zip/28528001/2",
+      "DOI": "doi:10.6084/m9.figshare.28528001"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

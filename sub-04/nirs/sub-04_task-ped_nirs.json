@@ -1,0 +1,11 @@
+{
+  "TaskName": "ped",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 226.92,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "OctaMon"
+}
