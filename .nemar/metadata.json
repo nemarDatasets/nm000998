@@ -1,9 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Additional Data for Safety Decision-Making for Autonomous Vehicles Integrating Passenger Physiological States by fNIRS.zip",
+  "description": "Functional near-infrared spectroscopy (fNIRS) data from 10 participants who watched simulated autonomous-driving scenarios (emergency braking, front-car cut-in, pedestrian crossing) and pressed a button when they judged the situation risky. The dataset is a BIDS derivative of the figshare release. It holds 5 s slices of oxygenated and deoxygenated haemoglobin concentration changes from 8 channels at 50 Hz. It supports reproduction of results on passenger-physiology-based safety decision-making for autonomous vehicles.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Haoyi Zheng": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "autonomous vehicles"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "passenger physiological state"
+    },
+    {
+      "term": "risk perception"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28528001",
@@ -26,14 +52,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Additional Data for Safety Decision-Making for Autonomous Vehicles Integrating Passenger Physiological States by fNIRS.zip",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "53.89 MB (31 files)"
   ],
@@ -43,25 +66,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset supporting research on safety decision-making for autonomous vehicles that integrates passenger physiological states. The recordings accompany a study approved by the Institutional Review Board of Tsinghua University. The data were originally deposited on figshare and redistributed under a CC-BY-4.0 license.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "autonomous vehicles"
-    },
-    {
-      "term": "passenger physiological states"
-    },
-    {
-      "term": "safety decision-making"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "8b1a6420d04222260573d812f9bb7dd96233ee33290caf3a7c4126cf5e2f62a9"
+  "methods_description": "Data were recorded with an Artinis OctaMon 2x4 channel continuous-wave NIRS device (8 channels, nominal wavelengths 760 and 850 nm). Processing included baseline correction with 20 s of resting data, cubic spline resampling to 50 Hz, and double exponential moving average filtering. Concentration changes were stored as 5 s (250-sample) slices. This conversion kept non-overlapping slices per episode plus the last slice of each episode.",
+  "source_hash": "9945b059089e2a25700dc8af285819733779dbf2b35ecf00dcdb63bca9879735"
 }
