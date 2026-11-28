@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Start of the slice, relative to its first sample",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the slice",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Label the source stores for this slice (human_label_total<N>.npy). The associated paper: 'the boolean value indicating whether the button was pushed was stored as the training label'; participants pressed the button to indicate that they perceived the state as risky.",
+    "Levels": {
+      "button_not_pushed": "label 0",
+      "button_pushed": "label 1"
+    }
+  },
+  "source_episode": {
+    "Description": "0-based index of the episode in the source arrays of this scenario and participant"
+  },
+  "source_window": {
+    "Description": "0-based index of this slice inside the source episode array fNIRS_total_O2Hb<N>.npy / fNIRS_total_HHb<N>.npy"
+  }
+}

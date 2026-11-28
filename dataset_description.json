@@ -1,24 +1,34 @@
 {
   "Name": "Additional Data for Safety Decision-Making for Autonomous Vehicles Integrating Passenger Physiological States by fNIRS.zip",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
     "Haoyi Zheng"
   ],
   "EthicsApprovals": [
-    "This study complied with the Declaration of Helsinki and later amendments of it. The content and procedures of this study were approved by the Institutional Review Board of Tsinghua University. (europepmc:PMC12069881 (doi:10.34133/cbsystems.0205))"
+    "This study complied with the Declaration of Helsinki and later amendments of it. The content and procedures of this study were approved by the Institutional Review Board of Tsinghua University. (https://doi.org/10.34133/cbsystems.0205)"
   ],
   "ReferencesAndLinks": [
-    "https://figshare.com/articles/dataset/Additional_Data_for_Safety_Decision-Making_for_Autonomous_Vehicles_Integrating_Passenger_Physiological_States_by_fNIRS_zip/28528001/2",
+    "https://figshare.com/articles/dataset/28528001",
     "https://doi.org/10.34133/cbsystems.0205"
   ],
   "SourceDatasets": [
     {
-      "URL": "https://figshare.com/articles/dataset/Additional_Data_for_Safety_Decision-Making_for_Autonomous_Vehicles_Integrating_Passenger_Physiological_States_by_fNIRS_zip/28528001/2",
+      "URL": "https://figshare.com/articles/dataset/28528001",
       "DOI": "doi:10.6084/m9.figshare.28528001"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Authors' processing before release",
+      "Description": "In the words of the associated paper (https://doi.org/10.34133/cbsystems.0205): 'First, 20 s of resting state data was collected before the onset of the stimulus, which was later used for baseline correction so that changes in hemoglobin concentration could be attained with our continuous-wave fNIRS device. Second, we resampled the signal with cubic spline interpolation at the sampling rate of 50 Hz to ensure that the signal was not affected by the unstable execution time. Finally, a double exponential moving average (DEMA) technique was used to exclude interference.' The release holds 5 s slices of O2Hb and HHb concentration changes; the paper does not say whether the slices were stored before or after the DEMA filter."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion of the released NumPy arrays to SNIRF/BIDS without changing values; each kept 5 s slice is its own epoched run; slices overlapping the previously kept slice were left out, except the last slice of each episode (see README and CHANGES)."
+    }
+  ]
 }

@@ -1,2 +1,7 @@
-1.0.0 2026-11-26
+1.0.0 2026-11-28
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+
+2.0.0 2026-11-28
+  - Re-converted from the source arrays. The first NEMAR copy had rebuilt "continuous" episodes by stitching the 5 s slices under the assumption of a one-sample stride (not supported by the data), with hard-coded optode coordinates; that copy is replaced.
+  - Changes made to the original (https://doi.org/10.6084/m9.figshare.28528001, version 2): NumPy arrays written as SNIRF, O2Hb/HHb as HbO/HbR, values unchanged; each kept 5 s slice is its own epoched run; 2099 of 175693 slices kept (first, non-overlapping and last slice of each episode, see README); no concatenation, filtering, scaling or resampling; label of each kept slice written to events.tsv; classifier_acc.csv not included.
+  - Typed as a BIDS derivative: the source holds haemoglobin concentration changes, not raw intensities.

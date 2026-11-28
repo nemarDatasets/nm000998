@@ -1,0 +1,16 @@
+{
+  "TaskName": "aeb",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 5.0,
+  "RecordingType": "epoched",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "OctaMon",
+  "EpochLength": 5.0,
+  "NIRSPlacementScheme": "n/a",
+  "SourceOptodeNote": "The source arrays hold 8 channels and do not say which transmitter and receiver form each channel. Each channel is written as its own nominal pair (S1_D1 ... S8_D8) because SNIRF needs indices; the optode counts are these nominal labels. The associated paper describes the device as an OctaMon with 8 transmitters (Tx1 to Tx8) and 2 receivers (Rx1, Rx2).",
+  "WavelengthNote": "The source release holds haemoglobin concentration changes only. The SNIRF probe/wavelengths array holds the nominal wavelengths stated in the associated paper (760 and 850 nm); they were not read from the data files.",
+  "CapManufacturer": "n/a"
+}
