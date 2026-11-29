@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Additional Data for Safety Decision-Making for Autonomous Vehicles Integrating Passenger Physiological States by fNIRS.zip",
-  "description": "Functional near-infrared spectroscopy (fNIRS) data from 10 participants who watched simulated autonomous-driving scenarios (emergency braking, front-car cut-in, pedestrian crossing) and pressed a button when they judged the situation risky. The dataset is a BIDS derivative of the figshare release. It holds 5 s slices of oxygenated and deoxygenated haemoglobin concentration changes from 8 channels at 50 Hz. It supports reproduction of results on passenger-physiology-based safety decision-making for autonomous vehicles.",
+  "description": "A BIDS derivative copy of functional near-infrared spectroscopy (fNIRS) data from 10 participants who watched simulated autonomous-driving scenarios (autonomous emergency braking, front car cut-in, pedestrian crossing) and pressed a button when they perceived the situation as risky. It contains 5 s slices of oxygenated and deoxygenated haemoglobin concentration changes from 8 channels, sampled at 50 Hz. The slices were converted to SNIRF from the original NumPy arrays, with overlapping near-duplicate slices omitted. The data support reproduction of results from a study on safety decision-making for autonomous vehicles that integrates passenger physiological states.",
+  "methods_description": "Data were recorded with an Artinis OctaMon 2x4 channel continuous-wave NIRS device (8 channels, nominal wavelengths 760 and 850 nm). Per the associated paper, signals were baseline-corrected with 20 s of resting data, resampled to 50 Hz with cubic spline interpolation, and filtered with a double exponential moving average. Participants watched simulated driving scenarios and pressed a button when they perceived risk. The released 5 s slices (250 samples) were converted unchanged to SNIRF/BIDS, with one slice per epoched run.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,18 +14,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "autonomous vehicles"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "passenger physiological state"
+      "term": "autonomous vehicles"
     },
     {
       "term": "risk perception"
+    },
+    {
+      "term": "passenger physiological state"
     },
     {
       "term": "hemoglobin concentration"
@@ -66,6 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Data were recorded with an Artinis OctaMon 2x4 channel continuous-wave NIRS device (8 channels, nominal wavelengths 760 and 850 nm). Processing included baseline correction with 20 s of resting data, cubic spline resampling to 50 Hz, and double exponential moving average filtering. Concentration changes were stored as 5 s (250-sample) slices. This conversion kept non-overlapping slices per episode plus the last slice of each episode.",
-  "source_hash": "9945b059089e2a25700dc8af285819733779dbf2b35ecf00dcdb63bca9879735"
+  "source_hash": "c7420ee00c2ff3a2071635c039898b50f6553857e2d1faa1beb044b80c66bc41"
 }
