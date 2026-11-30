@@ -30,5 +30,6 @@
       "Name": "nemar-digestion-framework",
       "Description": "Format conversion of the released NumPy arrays to SNIRF/BIDS without changing values; each kept 5 s slice is its own epoched run; slices overlapping the previously kept slice were left out, except the last slice of each episode (see README and CHANGES)."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000998"
 }
